@@ -1,0 +1,9 @@
+{
+    "id": "1",
+    "nombre": "Tacos el Güero",
+    "giro": "Alimentos",
+    "municipio": "Torreón",
+    "telefono": "8711234567",
+    "descripcion": "Tacos de asada y pastor",
+    "activo": true
+}
