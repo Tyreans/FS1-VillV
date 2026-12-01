@@ -15,7 +15,9 @@ Stack: Node.js + Express + MongoDB + Mongoose
 GET | /api/health | Esta viva la API? | 200
 GET | /api/negocios | Listar | 200
 GET | /api/negocios/:id | Detalle | 200, 404
-POST | /api/negocios | Crear | 200
+POST | /api/negocios | Crear | 201, 400
+PUT | /api/negocios | Actualizar | 200, 400, 404
+DELETE | /api/negocios/:id | Eliminar | 200, 404
 
 ### Query params en GET /api/negocio
 
