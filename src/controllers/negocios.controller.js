@@ -1,4 +1,3 @@
-
 // function validarPayload(body){
 //     const {nombre, municipio} = body;
 //     if(!nombre || municipio){
@@ -12,8 +11,14 @@
 
 import Negocio from '../models/Negocio.js';
 
-export async function listar(_req, res, next){
+export async function listar(req, res, next){
     try{
+        const filtro = {};
+
+        if (req.query.municipio){
+            filtro.municipio = req.query,municipio
+        }
+
         const data = await Negocio.find().sort({createdAt: -1});
         res.json({data: item})
     }catch(err){
